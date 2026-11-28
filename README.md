@@ -21,11 +21,11 @@ Find Odd One is a lightweight desktop application centered on visual pattern rec
 
 2. **Create and activate a virtual environment:**
    python -m venv venv
-   # Windows (Command Prompt)
+   *Windows (Command Prompt)*
    venv\Scripts\activate
-   # Windows (PowerShell)
+   *Windows (PowerShell)*
    .\venv\Scripts\Activate.ps1
-   # macOS / Linux
+   *macOS / Linux*
    source venv/bin/activate
    
 3. **Install dependencies:**
