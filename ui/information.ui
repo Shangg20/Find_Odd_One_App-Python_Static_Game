@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Frame</class>
+ <widget class="QFrame" name="Frame">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Frame</string>
+  </property>
+  <widget class="QLabel" name="info_bg">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1000</width>
+     <height>700</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-image: url(:/images/images/game_play_bg.png);
+background-repeat: no-repeat;
+background-position: center;
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="info_title_bg">
+   <property name="geometry">
+    <rect>
+     <x>80</x>
+     <y>110</y>
+     <width>821</width>
+     <height>531</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: #9ACD32;
+border-radius: 30px;
+
+
+
+</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="info_title">
+   <property name="geometry">
+    <rect>
+     <x>170</x>
+     <y>110</y>
+     <width>641</width>
+     <height>81</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Segoe UI</family>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <italic>false</italic>
+     <bold>true</bold>
+     <underline>false</underline>
+     <strikeout>false</strikeout>
+    </font>
+   </property>
+   <property name="autoFillBackground">
+    <bool>false</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: rgb(255, 255, 255);</string>
+   </property>
+   <property name="text">
+    <string>Which One's Weird?
+A Hilariously Challenging Game from Team OPA!</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignHCenter|Qt::AlignTop</set>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+   <property name="indent">
+    <number>0</number>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="close_button">
+   <property name="geometry">
+    <rect>
+     <x>900</x>
+     <y>0</y>
+     <width>101</width>
+     <height>101</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-image: url(:/images/images/close_button_GO.png);
+background-repeat: no-repeat;
+background-position: center;
+border: none;</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QScrollArea" name="description_scrollArea">
+   <property name="geometry">
+    <rect>
+     <x>120</x>
+     <y>210</y>
+     <width>731</width>
+     <height>391</height>
+    </rect>
+   </property>
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Preferred" vsizetype="MinimumExpanding">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgba(38, 166, 91, 0.4);
+border: 1px solid white;
+border-radius: 15px</string>
+   </property>
+   <property name="widgetResizable">
+    <bool>true</bool>
+   </property>
+   <widget class="QWidget" name="description_container">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>729</width>
+      <height>389</height>
+     </rect>
+    </property>
+    <widget class="QLabel" name="info_description">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>10</y>
+       <width>661</width>
+       <height>351</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Segoe UI</family>
+       <pointsize>18</pointsize>
+       <weight>50</weight>
+       <italic>false</italic>
+       <bold>false</bold>
+       <underline>false</underline>
+       <strikeout>false</strikeout>
+      </font>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(255, 255, 255);
+background-color: none;
+border: none;</string>
+     </property>
+     <property name="text">
+      <string>Prepare for a giggle-inducing, brain-bending adventure with Which One's Weird? – the wildly fun game created by the ingenious minds at Team OPA! Get ready to flex your observation muscles, test your color-spotting skills, and maybe even discover a hidden talent for spotting the hilariously out-of-place.
+
+This isn't your grandma's &quot;find the difference&quot; game (unless your grandma has exceptionally sharp eyes and a penchant for playful chaos!). Which One's Weird? takes the classic odd-one-out concept and throws it into a vibrant, fast-paced, and utterly addictive blender.
+
+Here's what makes this game so uniquely weird (in the best possible way!):
+
+A Kaleidoscope of Colors: We're not just talking about subtle shades here. We're talking bold, bright, and sometimes bizarre color combinations that'll make your eyes pop! Your mission? To spot the single item that dares to be a different color from the rest. It's a colorful challenge that's as visually stimulating as it is mentally engaging.
+
+From Easy Peasy to Seriously Tricky: We start you off gently, with a manageable handful of choices. But don't let that fool you! As you progress, the number of items explodes, and the color differences become increasingly subtle (and sometimes hilariously unexpected). Get ready for a real test of your observation skills and your ability to resist the urge to scream, &quot;I can't find it!&quot;
+
+Tick-Tock! The 10-Second Countdown  Every level is a race against time. You've got a mere 10 seconds to pinpoint the weird one before the timer runs out. The pressure is on, the stakes are high, and the adrenaline is pumping! It's a heart-stopping, laugh-out-loud experience that'll keep you coming back for more.
+
+Game Over? Try Again, Silly Running out of time doesn't mean the fun is over. It just means it's time to sharpen your focus, hone your skills, and prepare for another round of colorful chaos. There's no limit to the number of times you can try, so keep those eyes peeled and those brains buzzing!
+
+More Than Just a Game: While we're all about the laughs and the thrills, Which One's Weird? secretly helps players develop crucial skills like observation, color recognition, and quick thinking. It's learning disguised as pure, unadulterated fun!
+
+So, gather your friends, family, or even your pet goldfish (if it can operate a touchscreen!), and prepare to dive into the wonderfully weird world of Which One's Weird? Get ready for a game that's as addictive as it is hilarious. Enjoy!</string>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+     <property name="indent">
+      <number>0</number>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <resources>
+  <include location="../about_info.qrc"/>
+ </resources>
+ <connections/>
+</ui>

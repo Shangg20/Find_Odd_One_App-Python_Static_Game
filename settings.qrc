@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="images">
+    <file>images/close_button.png</file>
+    <file>images/game_play_bg.png</file>
+    <file>images/music_button.png</file>
+    <file>images/volume_button.png</file>
+  </qresource>
+</RCC>

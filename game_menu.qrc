@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="images">
+    <file>images/game_menu_bg.JPG</file>
+    <file>images/info_button.png</file>
+  </qresource>
+</RCC>
