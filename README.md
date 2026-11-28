@@ -18,3 +18,22 @@ Find Odd One is a lightweight desktop application centered on visual pattern rec
    ```bash
    git clone https://github.com/Shangg20/Find_Odd_One_App-Python_Static_Game.git
    cd Find_Odd_One_App-Python_Static_Game
+
+2. **Create and activate a virtual environment:**
+   python -m venv venv
+   # Windows (Command Prompt)
+   venv\Scripts\activate
+   # Windows (PowerShell)
+   .\venv\Scripts\Activate.ps1
+   # macOS / Linux
+   source venv/bin/activate
+   
+3. **Install dependencies:**
+   pip install PyQt5
+
+4. **Run the application:**
+   python game_loading.py
+
+## Developers:
+1. Mark Steven Camposano
+2. Ann Trecia Balendo
